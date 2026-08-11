@@ -1,0 +1,16 @@
+{
+  "name": "hawaii-chat-tasks",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CSV の準備リストを Google Chat スペースの共有タスクとして一括登録するローカル実行スクリプト",
+  "type": "commonjs",
+  "scripts": {
+    "plan": "node src/hawaii-chat-tasks.js --dry-run",
+    "inspect": "node src/hawaii-chat-tasks.js --inspect",
+    "pilot": "node src/hawaii-chat-tasks.js --run --limit 3",
+    "run": "node src/hawaii-chat-tasks.js --run"
+  },
+  "dependencies": {
+    "playwright": "^1.56.1"
+  }
+}

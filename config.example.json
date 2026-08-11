@@ -1,0 +1,25 @@
+{
+  "_comment": "このファイルを config.json にコピーして環境に合わせて編集してください。",
+
+  "spaceName": "ハワイ準備",
+
+  "_comment_profile": "ログイン済み Chrome のプロファイル。実行前に Chrome を完全終了しておくこと。macOS/Windows/Linux の既定値は README を参照。",
+  "chromeUserDataDir": "",
+  "chromeProfileDirectory": "Default",
+  "chromeChannel": "chrome",
+
+  "_comment_assignee": "担当者を設定する場合のみ、スペースのメンバー表示名を正確に記入する。空文字のままなら未割り当てで作成する（CSV の assignee_hint が 父/母 の行が対象）。`npm run inspect` でメンバー一覧を出力できる。",
+  "assigneeMap": {
+    "父": "",
+    "母": ""
+  },
+
+  "_comment_csv": "CSV のパス（リポジトリルートからの相対パス）。",
+  "csvPath": "data/hawaii_google_chat_tasks_final.csv",
+
+  "_comment_pace": "1 タスクごとの待機ミリ秒。Google 側のレート制限や UI 追従のため 0 にはしないこと。",
+  "delayMsBetweenTasks": 1200,
+
+  "_comment_dates": "期限を設定するか。false にすると期限なしで作成する。",
+  "setDueDates": true
+}
