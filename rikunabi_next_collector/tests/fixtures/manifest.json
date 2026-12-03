@@ -1,0 +1,11 @@
+{
+  "_note": "offline fixture map used by collect.py --offline-fixtures",
+  "search_first_page": "list_kw_denkikouji_p0.html",
+  "search_cursor_pages": {
+    "FIXTURE_CURSOR_1": "list_kw_denkikouji_p1_synthetic.html"
+  },
+  "details": {
+    "jk8e34b29a6d96ee46": "detail_jk8e34b29a6d96ee46.html",
+    "jkacc72fb737ccefa9": "detail_jkacc72fb737ccefa9.html"
+  }
+}
